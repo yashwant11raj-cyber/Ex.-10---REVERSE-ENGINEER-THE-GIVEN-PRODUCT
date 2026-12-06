@@ -30,13 +30,11 @@
   ###   ●	Close the doors of the 3d printer.
   ###   ●	Open the file from the USB storage and select the Print option.
 
-## Input:
-
 ### Output:
+<img width="1225" height="792" alt="WhatsApp Image 2026-12-06 at 11 27 39 AM" src="https://github.com/user-attachments/assets/f475ad33-18d3-41cf-99c8-b0c94a122a59" />
 
-
-### Name:
-### Register Number:
+### Name: YASHWANT RAJ P
+### Register Number: 26006135
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
